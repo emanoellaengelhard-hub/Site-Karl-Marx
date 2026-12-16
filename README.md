@@ -16,11 +16,11 @@ O trabalho consiste em um site informativo sobre **Karl Marx**, chamado **Marxz�
 
 | Home | Biografia |
 |---|---|
-| ![Home](https://raw.githubusercontent.com/pe-vargas/site-marx/main/screenshots/home.png) | ![Biografia](https://raw.githubusercontent.com/pe-vargas/site-marx/main/screenshots/biografia.png) |
+| ![Home](screenshots/home.png) | ![Biografia](screenshots/biografia.png) |
 
 | Linha do Tempo | Quiz |
 |---|---|
-| ![Linha do Tempo](https://raw.githubusercontent.com/pe-vargas/site-marx/main/screenshots/linhadotempo.png) | ![Quiz](https://raw.githubusercontent.com/pe-vargas/site-marx/main/screenshots/quiz.png) |
+| ![Linha do Tempo](screenshots/linhadotempo.png) | ![Quiz](screenshots/quiz.png) |
 
 ## Objetivos
 
@@ -64,16 +64,26 @@ Em seguida, acessar `http://localhost:8000` no navegador.
 ## Estrutura do projeto
 
 ```text
-index.php          página inicial
-biografia.php      biografia de Karl Marx
-obras.php          principais obras
-linhadotempo.php   linha do tempo
-quiz.php           quiz sobre Karl Marx
-contato.php        formulário de contato
-
-css/               estilos por página
-img/               imagens do site
-screenshots/       capturas de tela deste README
+site-marx/
+│
+├── index.php
+├── biografia.php
+├── obras.php
+├── linhadotempo.php
+├── quiz.php
+├── contato.php
+│
+├── css/
+│   └── estilos do projeto
+│
+├── img/
+│   └── imagens utilizadas no site
+│
+└── screenshots/
+    ├── home.png
+    ├── biografia.png
+    ├── linhadotempo.png
+    └── quiz.png
 ```
 
 Cada pasta possui seu próprio README: [css](css/README.md) · [img](img/README.md) · [screenshots](screenshots/README.md)
