@@ -1,4 +1,4 @@
-# Marxzão da Massa — Site sobre Karl Marx
+# Site sobre Karl Marx
 
 **Universidade Tuiuti do Paraná | 2026**
 
