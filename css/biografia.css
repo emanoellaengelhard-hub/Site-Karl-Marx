@@ -1,0 +1,105 @@
+body{
+    background:#d8c3a5;
+    color:#3b2418;
+    font-family:Georgia, 'Times New Roman', serif;
+    line-height:1.8;
+    margin:0;
+    padding:0;
+}
+.principal{
+    background:#7a0f1f;
+    padding:15px 40px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.2);
+}
+.principal a{
+    color:white;
+    text-decoration:none;
+    font-size:20px;
+    font-weight:bold;
+    transition:0.3s;
+}
+.principal a:hover{
+    color:#f0e2cf;
+}
+.titulo{
+    text-align:center;
+    margin:40px 0 20px 0;
+}
+.titulo h1{
+    color:#7a0f1f;
+    font-size:3.5rem;
+    margin-bottom:15px;
+}
+.linha{
+    width:220px;
+    height:5px;
+    background:#a61e34;
+    margin:auto;
+    border-radius:20px;
+}
+.container{
+    display:flex;
+    align-items:flex-start;
+    gap:40px;
+    width:90%;
+    max-width:1300px;
+    margin:40px auto;
+}
+.foto{
+    display:flex;
+    flex-direction:column;
+    background:#7a0f1f;
+    padding:20px;
+    border-radius:20px;
+    box-shadow:0 8px 20px rgba(0,0,0,.25);
+    transition:.3s;
+}
+.foto:hover{
+    transform:translateY(-5px);
+}
+.foto img{
+    width:320px;
+    display:block;
+    border-radius:15px;
+    border:5px solid #f0e2cf;
+}
+.texto{
+    flex:1;
+    background:#f0e2cf;
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0 6px 15px rgba(0,0,0,.15);
+    transition:.3s;
+}
+.texto:hover{
+    transform:translateY(-5px);
+}
+.texto p{
+    margin:0;
+    background:none;
+    box-shadow:none;
+    padding:0;
+    width:100%;
+    font-size:19px;
+}
+.citacao{
+    width:80%;
+    margin:50px auto;
+    text-align:center;
+    color:#7a0f1f;
+    font-style:italic;
+}
+.citacao blockquote{
+    background:#f0e2cf;
+    padding:30px;
+    border-left:8px solid #a61e34;
+    border-radius:15px;
+    box-shadow:0 4px 12px rgba(0,0,0,.12);
+}
+footer{
+    background:#7a0f1f;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:50px;
+}
